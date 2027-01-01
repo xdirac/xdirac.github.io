@@ -6,13 +6,14 @@ $('#mode').onclick = () => {
 }
 const select = $('.filter select')
 if (select) {
-  const filter = select.parentElement
   function update() {
-    const groups = document.querySelectorAll('.group')
-    for (const row of document.querySelectorAll('.row'))
+    const rows = [...document.querySelectorAll('.row')]
+    for (const row of rows)
       row.hidden = !!select.value && row.dataset.category !== select.value
-    for (const group of groups) group.hidden = !group.querySelector('.row:not([hidden])')
-    $('.group:not([hidden]) .group-title')?.append(filter)
+    for (const group of document.querySelectorAll('.group'))
+      group.hidden = !group.querySelector('.row:not([hidden])')
+    const empty = $('.list-empty')
+    if (empty) empty.hidden = !select.value || rows.some(row=>!row.hidden)
   }
   select.onchange = update
   window.addEventListener('pageshow', update)

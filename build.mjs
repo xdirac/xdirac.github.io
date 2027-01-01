@@ -46,7 +46,7 @@ const posts = fs.readdirSync('posts',{withFileTypes:true})
   .filter(f=>f.isFile() && /\.md$/i.test(f.name) && !/^[_.]/.test(f.name))
   .map(f=>post(f.name)).sort((a,b)=>b.date.localeCompare(a.date)||a.stem.localeCompare(b.stem))
 const years = [...new Set(posts.map(p=>p.date.slice(0,4)))]
-const categories = [...new Set(posts.map(p=>p.category))]
+const categories = [...new Set([...(Array.isArray(site.categories) ? site.categories.map(String) : []), ...posts.map(p=>p.category)])]
 const icons = {
   search:'<circle cx="10.5" cy="10.5" r="7.4"/><path d="m16 16 5 5"/>',
   moon:'<path d="M21 13A9 9 0 0 1 11 3a9 9 0 1 0 10 10Z"/>',
@@ -82,8 +82,12 @@ ${formulas?`<link rel="stylesheet" href="${prefix}assets/katex.min.css">`:''}
 }
 const row = p => `<a class="row" data-category="${esc(p.category)}" href="${p.url}"><time datetime="${p.date}">${p.date.slice(5)}</time><span>${esc(p.title)}</span><small>${esc(p.category)}</small>${icon('arrow')}</a>`
 const filter = `<label class="filter"><select aria-label="按分类筛选"><option value="">全部分类</option>${categories.map(c=>`<option>${esc(c)}</option>`).join('')}</select>${icon('down')}</label>`
-const list = archive => years.map((y,i)=>`<section class="group"><div class="group-title"><h2>${y}</h2>${archive?'':i===0?filter:''}</div>
-${posts.filter(p=>p.date.startsWith(y)).map(row).join('')}</section>`).join('') || '<p>还没有文章。</p>'
+const list = archive => {
+  const groups = years.map(y=>`<section class="group"><div class="group-title"><h2>${y}</h2></div>
+${posts.filter(p=>p.date.startsWith(y)).map(row).join('')}</section>`).join('')
+  if (!groups) return '<p class="list-empty">还没有文章。</p>'
+  return `${archive?'':`<div class="list-tools">${filter}</div>`}${groups}${archive?'':'<p class="list-empty" hidden>这个分类下还没有文章。</p>'}`
+}
 
 fs.rmSync(out,{recursive:true,force:true})
 fs.cpSync('assets','dist/assets',{recursive:true})
