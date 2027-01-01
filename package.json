@@ -1,0 +1,15 @@
+{
+  "name": "xymerus-blog",
+  "private": true,
+  "scripts": {
+    "build": "node build.mjs",
+    "preview": "npm run build && node preview.mjs"
+  },
+  "dependencies": {
+    "@traptitech/markdown-it-katex": "3.6.0",
+    "highlight.js": "11.13.0",
+    "katex": "0.16.47",
+    "markdown-it": "14.5.0",
+    "yaml": "2.9.1"
+  }
+}
