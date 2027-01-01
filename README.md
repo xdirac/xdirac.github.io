@@ -1,4 +1,4 @@
-# XDirac
+# Xie Baokun
 
 [阅读博客](https://xymerus.github.io/) · [上传文章](https://github.com/xymerus/xymerus.github.io/upload/main/posts) · [在线写作](https://github.com/xymerus/xymerus.github.io/new/main/posts) · [查看发布进度](https://github.com/xymerus/xymerus.github.io/actions)
 
