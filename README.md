@@ -31,7 +31,16 @@ category: 物理
 - 行内公式用 `$x^2$`，独立公式用两行 `$$` 包围。代码块在三个反引号后写语言名，例如 `python`。
 - [管理文章](https://github.com/xdirac/xdirac.github.io/tree/main/posts)时，直接编辑或删除对应的 Markdown 文件并提交即可。改文件名也会改变网址。
 - 修改 `site.json` 调整站名、副标题和分类列表（`categories`，例如 `["随笔", "物理"]`），`about.md` 是关于页。站点插画由 `landscape.mjs` 生成。
-- 只读取 `posts` 顶层非点号、非下划线开头的 Markdown 文件。图片支持 PNG、JPEG、WebP、GIF、AVIF 和 SVG。请仅上传可信图片。
+- 首页、归档和 RSS 只读取 `posts` 顶层非点号、非下划线开头的 Markdown 文件；贴在文章下面的子文件写法见下。图片支持 PNG、JPEG、WebP、GIF、AVIF 和 SVG。请仅上传可信图片。
+- 子文件：在 `posts` 下建一个与父文章同名的文件夹，例如 `posts/理论物理沉思录/理论力学.md`。子文件会按 `order` 从小到大排列在父文章末尾，并生成 `posts/理论物理沉思录/理论力学.html`；可以用 `summary` 写一句简介。子文件不单独出现在首页、归档和 RSS，但会被搜索到。例如：
+
+  ```yaml
+  ---
+  title: 理论力学
+  order: 1
+  summary: 从牛顿定律到最小作用量原理。
+  ---
+  ```
 
 ## 本地预览
 
