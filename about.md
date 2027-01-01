@@ -4,4 +4,4 @@
 
 想按时间翻阅，可以去[归档](archive.html)。也可以按下 `/`，搜一个感兴趣的词。
 
-[在 GitHub 上找到我 ↗](https://github.com/xymerus)
+[在 GitHub 上找到我 ↗](https://github.com/xdirac)

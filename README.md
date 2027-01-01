@@ -1,6 +1,6 @@
 # Xie Baokun’s Blog
 
-[阅读博客](https://xymerus.github.io/) · [上传文章](https://github.com/xymerus/xymerus.github.io/upload/main/posts) · [在线写作](https://github.com/xymerus/xymerus.github.io/new/main/posts) · [查看发布进度](https://github.com/xymerus/xymerus.github.io/actions)
+[阅读博客](https://xdirac.github.io/) · [上传文章](https://github.com/xdirac/xdirac.github.io/upload/main/posts) · [在线写作](https://github.com/xdirac/xdirac.github.io/new/main/posts) · [查看发布进度](https://github.com/xdirac/xdirac.github.io/actions)
 
 ## 发布文章
 
@@ -28,7 +28,7 @@ category: 生活
 
 - 图片可以和文章一起上传到 `posts`，写成 `![湖边](lake.jpg)`。也可以拖入整个 `images` 文件夹，写成 `![湖边](images/lake.jpg)`。路径大小写要一致，不要用电脑上的绝对路径。
 - 行内公式用 `$x^2$`，独立公式用两行 `$$` 包围。代码块在三个反引号后写语言名，例如 `python`。
-- [管理文章](https://github.com/xymerus/xymerus.github.io/tree/main/posts)时，直接编辑或删除对应的 Markdown 文件并提交即可。改文件名也会改变网址。三个初始文件是可替换的示例。
+- [管理文章](https://github.com/xdirac/xdirac.github.io/tree/main/posts)时，直接编辑或删除对应的 Markdown 文件并提交即可。改文件名也会改变网址。三个初始文件是可替换的示例。
 - 修改 `site.json` 调整站名和副标题，`about.md` 是关于页。站点插画由 `landscape.mjs` 生成。
 - 只读取 `posts` 顶层非点号、非下划线开头的 Markdown 文件。图片支持 PNG、JPEG、WebP、GIF、AVIF 和 SVG。请仅上传可信图片。
 
