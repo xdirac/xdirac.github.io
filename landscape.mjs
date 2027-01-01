@@ -2,7 +2,7 @@
 export function landscape(night = false) {
   const [sky, cloud, sun, snow, far, ridge, pine, ink, water, light] = night
     ? ['#191b20','#303540','#ffda94','#858d9d','#515a6a','#3c4554','#292f3c','#101217','#242c37','#ffb55e']
-    : ['#fcfbf8','#edece7','#ff8646','#eeefeb','#cbd1d0','#99a5a6','#596969','#242e30','#e5eae7','#ff984f']
+    : ['#ffffff','#edece7','#ff8646','#eeefeb','#cbd1d0','#99a5a6','#596969','#242e30','#e5eae7','#ff984f']
   let seed = 431
   const random = () => (seed = seed * 16807 % 2147483647) / 2147483647
   const round = Math.round

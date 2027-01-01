@@ -65,10 +65,10 @@ function page(title, content, active='', prefix='', formulas=false) {
   return `<!doctype html>
 <html lang="zh-CN"><head>
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
-<title>${title?esc(title)+' · ':''}${htmlTitle} · ${esc(site.author)}</title>
+<title>${title?esc(title)+' · ':''}${htmlTitle}</title>
 <meta name="description" content="${esc(title || site.subtitle)}">
-<script>try { if ((localStorage.mode || (matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light'))==='dark') document.documentElement.dataset.mode='dark' } catch {}</script>
-<link rel="icon" href="${prefix}assets/cat.svg"><link rel="stylesheet" href="${prefix}assets/style.css">
+<script>try { if (localStorage.mode==='dark') document.documentElement.dataset.mode='dark' } catch {}</script>
+<link rel="icon" href="${prefix}assets/cat.svg"><link rel="stylesheet" href="${prefix}assets/style.css?v=2">
 ${formulas?`<link rel="stylesheet" href="${prefix}assets/katex.min.css">`:''}
 <link rel="alternate" type="application/rss+xml" href="${prefix}feed.xml" title="${htmlTitle}">
 <script defer src="${prefix}assets/app.js"></script></head>
