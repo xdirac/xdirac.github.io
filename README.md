@@ -29,7 +29,7 @@ category: 物理
 - 分类列表由 `site.json` 的 `categories` 决定，当前是「随笔」和「物理」。文章里写 `category: 物理` 就归到物理，写其他分类也会自动出现在筛选中。
 - 图片可以和文章一起上传到 `posts`，写成 `![湖边](lake.jpg)`。也可以拖入整个 `images` 文件夹，写成 `![湖边](images/lake.jpg)`。路径大小写要一致，不要用电脑上的绝对路径。
 - 行内公式用 `$x^2$`，独立公式用两行 `$$` 包围。代码块在三个反引号后写语言名，例如 `python`。
-- [管理文章](https://github.com/xdirac/xdirac.github.io/tree/main/posts)时，直接编辑或删除对应的 Markdown 文件并提交即可。改文件名也会改变网址。三个初始文件是可替换的示例。
+- [管理文章](https://github.com/xdirac/xdirac.github.io/tree/main/posts)时，直接编辑或删除对应的 Markdown 文件并提交即可。改文件名也会改变网址。
 - 修改 `site.json` 调整站名、副标题和分类列表（`categories`，例如 `["随笔", "物理"]`），`about.md` 是关于页。站点插画由 `landscape.mjs` 生成。
 - 只读取 `posts` 顶层非点号、非下划线开头的 Markdown 文件。图片支持 PNG、JPEG、WebP、GIF、AVIF 和 SVG。请仅上传可信图片。
 
